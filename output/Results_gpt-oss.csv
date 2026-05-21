@@ -1,0 +1,363 @@
+============================================================
+  CLS Classifier — Gemma4 Edition
+  Articles : 39
+  Runs     : 5
+  Primary  : Ollama Cloud (gpt-oss:120b-cloud)
+  Fallback : OpenRouter   (google/gemma-3-27b-it)
+============================================================
+
+[  1/39] ID=1  "Wir müssen Superreiche endlich stärker besteuern  Das reichste Prozent…"
+   Run 1: score=3, conf=85, backend=ollama
+   Run 2: score=4, conf=90, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=3, conf=85, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [3, 4, None, 3, None]  avg=3.3
+   💾 checkpoint saved (1/39 articles)
+
+[  2/39] ID=2  "Politologin über soziale Ungleichheit „Ich habe die Extreme kennengele…"
+   Run 1: score=3, conf=80, backend=ollama
+   Run 2: score=3, conf=85, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=4, conf=90, backend=ollama
+   → scores: [3, 3, None, None, 4]  avg=3.3
+   💾 checkpoint saved (2/39 articles)
+
+[  3/39] ID=3  "Soziales Leben Hohe Mieten treiben Menschen in die Armut Eine Podiumsd…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=5, conf=80, backend=ollama
+   Run 5: score=4, conf=80, backend=ollama
+   → scores: [None, None, 4, 5, 4]  avg=4.3
+   💾 checkpoint saved (3/39 articles)
+
+[  4/39] ID=4  "     Es war die größte Gräueltat, die die Taliban seit ihrer Gründung …"
+   Run 1: score=5, conf=0, backend=ollama
+   Run 2: score=5, conf=0, backend=ollama
+   Run 3: score=5, conf=0, backend=ollama
+   Run 4: score=5, conf=0, backend=ollama
+   Run 5: score=5, conf=0, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+   💾 checkpoint saved (4/39 articles)
+
+[  5/39] ID=5  "Marktwirtschaft: Effizient, aber nicht gerecht  Die Marktwirtschaft er…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, None, None, None, None]  avg=None
+   💾 checkpoint saved (5/39 articles)
+
+[  6/39] ID=6  "Fairer Kapitalismus Gerechtigkeit ist machbar Der Kapitalismus ist ein…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=5, conf=85, backend=ollama
+   Run 3: score=4, conf=80, backend=ollama
+   Run 4: score=4, conf=85, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, 5, 4, 4, None]  avg=4.3
+   💾 checkpoint saved (6/39 articles)
+
+[  7/39] ID=7  "Reformen Die Bundesregierung steckt in einem Steuerdilemma Finanzminis…"
+   Run 1: score=5, conf=85, backend=ollama
+   Run 2: score=5, conf=80, backend=ollama
+   Run 3: score=6, conf=85, backend=ollama
+   Run 4: score=5, conf=80, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [5, 5, 6, 5, None]  avg=5.2
+   💾 checkpoint saved (7/39 articles)
+
+[  8/39] ID=8  "     Als Christian Salle den Drogeriemarkt in der Hamburger Innenstadt…"
+   Run 1: score=7, conf=None, backend=ollama
+   Run 2: score=7, conf=80, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=7, conf=80, backend=ollama
+   → scores: [7, 7, None, None, 7]  avg=7.0
+   💾 checkpoint saved (8/39 articles)
+
+[  9/39] ID=9  "MEINUNG Das wahre Problem des deutschen Sozialstaats Deutschland kassi…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=4, conf=90, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, None, None, 4, None]  avg=4.0
+   💾 checkpoint saved (9/39 articles)
+
+[ 10/39] ID=10  "Wie man ein reiches Land arm regiert Deutschland hat sich in teuren Tr…"
+   Run 1: score=7, conf=85, backend=ollama
+   Run 2: score=8, conf=85, backend=ollama
+   Run 3: score=7, conf=80, backend=ollama
+   Run 4: score=7, conf=85, backend=ollama
+   Run 5: score=7, conf=80, backend=ollama
+   → scores: [7, 8, 7, 7, 7]  avg=7.2
+   💾 checkpoint saved (10/39 articles)
+
+[ 11/39] ID=11  "Diese Reform des Sozialstaats wäre ein Gewinn für alle Eine Kommission…"
+   Run 1: score=5, conf=80, backend=ollama
+   Run 2: score=4, conf=85, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=5, conf=85, backend=ollama
+   Run 5: score=4, conf=85, backend=ollama
+   → scores: [5, 4, None, 5, 4]  avg=4.5
+   💾 checkpoint saved (11/39 articles)
+
+[ 12/39] ID=12  "ZUKUNFT DES SOZIALSTAATS : Faulheit, Bullshit, Klugscheißerei Welcher …"
+   Run 1: score=5, conf=65, backend=ollama
+   Run 2: score=5, conf=80, backend=ollama
+   Run 3: score=6, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [5, 5, 6, None, None]  avg=5.3
+   💾 checkpoint saved (12/39 articles)
+
+[ 13/39] ID=13  "Der Sozialstaat braucht mehr als ein Facelifting Gesetzliche Ansprüche…"
+   Run 1: score=5, conf=80, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=6, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [5, None, 6, None, None]  avg=5.5
+   💾 checkpoint saved (13/39 articles)
+
+[ 14/39] ID=14  "Tax the rich? Steuergerechtigkeit ist mehr als eine Neiddebatte Von Ma…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=90, backend=ollama
+   Run 3: score=6, conf=85, backend=ollama
+   Run 4: score=6, conf=85, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [6, 6, 6, 6, None]  avg=6.0
+   💾 checkpoint saved (14/39 articles)
+
+[ 15/39] ID=15  "Wie man den Kapitalismus zum Stillstand bringt Die Ideen der "Vulkangr…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=1, conf=90, backend=ollama
+   Run 4: score=1, conf=90, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, None, 1, 1, None]  avg=1.0
+   💾 checkpoint saved (15/39 articles)
+
+[ 16/39] ID=16  "Die Erbschaftsteuer ist eine scharfe Waffe im Dienst der Umverteilung …"
+   Run 1: score=3, conf=90, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=4, conf=80, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=3, conf=85, backend=ollama
+   → scores: [3, None, 4, None, 3]  avg=3.3
+   💾 checkpoint saved (16/39 articles)
+
+[ 17/39] ID=17  "Bessere Firmen dank Erbschaftsteuer Bisher bleiben Unternehmen oft in …"
+   Run 1: score=5, conf=80, backend=ollama
+   Run 2: score=5, conf=85, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=7, conf=85, backend=ollama
+   Run 5: score=4, conf=80, backend=ollama
+   → scores: [5, 5, None, 7, 4]  avg=5.2
+   💾 checkpoint saved (17/39 articles)
+
+[ 18/39] ID=18  "Die Freiheit, nicht das Gleiche zu wollen Eine neue Untersuchung zum "…"
+   Run 1: score=5, conf=80, backend=ollama
+   Run 2: score=5, conf=70, backend=ollama
+   Run 3: score=6, conf=70, backend=ollama
+   Run 4: score=5, conf=0, backend=ollama
+   Run 5: score=5, conf=0, backend=ollama
+   → scores: [5, 5, 6, 5, 5]  avg=5.2
+   💾 checkpoint saved (18/39 articles)
+
+[ 19/39] ID=19  "Erbschaftsteuer muss Ländersache sein Deutschland steht an einem Wende…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=7, conf=90, backend=ollama
+   Run 3: score=7, conf=85, backend=ollama
+   Run 4: score=7, conf=85, backend=ollama
+   Run 5: score=7, conf=90, backend=ollama
+   → scores: [None, 7, 7, 7, 7]  avg=7.0
+   💾 checkpoint saved (19/39 articles)
+
+[ 20/39] ID=20  "Der Sozialstaat in der Bewährung Weiches Staatsstrukturprinzip oder ro…"
+   Run 1: score=4, conf=80, backend=ollama
+   Run 2: score=3, conf=85, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=4, conf=90, backend=ollama
+   Run 5: score=4, conf=80, backend=ollama
+   → scores: [4, 3, 4, 4, 4]  avg=3.8
+   💾 checkpoint saved (20/39 articles)
+
+[ 21/39] ID=21  "Große Worte, kleine Listen  Mit kleinteiligen To-do-Listen wird die EU…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=8, conf=85, backend=ollama
+   Run 3: score=7, conf=80, backend=ollama
+   Run 4: score=7, conf=80, backend=ollama
+   Run 5: score=7, conf=80, backend=ollama
+   → scores: [None, 8, 7, 7, 7]  avg=7.2
+   💾 checkpoint saved (21/39 articles)
+
+[ 22/39] ID=22  "Schulden sind kein Zauberstab  Von Patrick Welter  Vor einem Jahr bega…"
+   Run 1: score=7, conf=85, backend=ollama
+   Run 2: score=7, conf=85, backend=ollama
+   Run 3: score=7, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=7, conf=90, backend=ollama
+   → scores: [7, 7, 7, None, 7]  avg=7.0
+   💾 checkpoint saved (22/39 articles)
+
+[ 23/39] ID=23  "Mehr Freiraum für Marktprozesse  Für Eingriffe aller Art gilt: Die Sum…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=7, conf=80, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=7, conf=85, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, 7, None, 7, None]  avg=7.0
+   💾 checkpoint saved (23/39 articles)
+
+[ 24/39] ID=24  "Aktienrente jetzt!  Die Ampel-Koalition verschleppt die Aktienrente. F…"
+   Run 1: score=7, conf=85, backend=ollama
+   Run 2: score=6, conf=80, backend=ollama
+   Run 3: score=7, conf=80, backend=ollama
+   Run 4: score=6, conf=75, backend=ollama
+   Run 5: score=6, conf=80, backend=ollama
+   → scores: [7, 6, 7, 6, 6]  avg=6.4
+   💾 checkpoint saved (24/39 articles)
+
+[ 25/39] ID=25  "Schuldenbremse einfach nur einhalten  Die Schuldenbremse des Grundgese…"
+   Run 1: score=6, conf=80, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, None, None, None, 6]  avg=6.0
+   💾 checkpoint saved (25/39 articles)
+
+[ 26/39] ID=26  "Renten-Papst warnt vor Kosten-Explosion: Sozial-Beiträge könnten auf 5…"
+   Run 1: score=4, conf=85, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=4, conf=70, backend=ollama
+   Run 4: score=4, conf=85, backend=ollama
+   Run 5: score=6, conf=70, backend=ollama
+   → scores: [4, None, 4, 4, 6]  avg=4.5
+   💾 checkpoint saved (26/39 articles)
+
+[ 27/39] ID=27  "Gunnar Schupelius – Mein Ärger: Regierung kann den Benzinpreis sofort …"
+   Run 1: score=7, conf=85, backend=ollama
+   Run 2: score=7, conf=90, backend=ollama
+   Run 3: score=7, conf=90, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [7, 7, 7, None, None]  avg=7.0
+   💾 checkpoint saved (27/39 articles)
+
+[ 28/39] ID=28  "Wirtschaft fordert XL-Reformpaket: Merz soll es endlich so machen wie …"
+   Run 1: score=7, conf=80, backend=ollama
+   Run 2: score=7, conf=85, backend=ollama
+   Run 3: score=7, conf=85, backend=ollama
+   Run 4: score=7, conf=80, backend=ollama
+   Run 5: score=7, conf=85, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+   💾 checkpoint saved (28/39 articles)
+
+[ 29/39] ID=29  "Gleichheit macht glücklich  ÖKONOMIE Egalitäre Gesellschaften sind nic…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, None, 4, None, None]  avg=4.0
+   💾 checkpoint saved (29/39 articles)
+
+[ 30/39] ID=30  "Wer viel Geld verdient, hat in der Regel einen hohen sozialen Status. …"
+   Run 1: score=4, conf=80, backend=ollama
+   Run 2: score=4, conf=90, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=4, conf=85, backend=ollama
+   Run 5: score=3, conf=90, backend=ollama
+   → scores: [4, 4, 4, 4, 3]  avg=3.8
+   💾 checkpoint saved (30/39 articles)
+
+[ 31/39] ID=31  "GesellschaftUngleichheit muss nicht gleichbedeutend mit Ungerechtigkei…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=5, conf=85, backend=ollama
+   Run 4: score=4, conf=80, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, None, 5, 4, None]  avg=4.5
+   💾 checkpoint saved (31/39 articles)
+
+[ 32/39] ID=32  "Im Vergleich zu anderen Industrienationen fällt die Ungleichheit der N…"
+   Run 1: score=5, conf=85, backend=ollama
+   Run 2: score=5, conf=90, backend=ollama
+   Run 3: score=5, conf=90, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=5, conf=80, backend=ollama
+   → scores: [5, 5, 5, None, 5]  avg=5.0
+   💾 checkpoint saved (32/39 articles)
+
+[ 33/39] ID=33  "Einkommen in Deutschland sind so ungleich verteilt wie noch nie  Der A…"
+   Run 1: score=4, conf=85, backend=ollama
+   Run 2: score=4, conf=85, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=4, conf=90, backend=ollama
+   → scores: [4, 4, 4, None, 4]  avg=4.0
+   💾 checkpoint saved (33/39 articles)
+
+[ 34/39] ID=34  "Lohnungleichheit steigt auf Rekordniveau Laut einer Studie der Hans-Bö…"
+   Run 1: score=4, conf=85, backend=ollama
+   Run 2: score=4, conf=70, backend=ollama
+   Run 3: score=4, conf=70, backend=ollama
+   Run 4: score=4, conf=85, backend=ollama
+   Run 5: score=4, conf=70, backend=ollama
+   → scores: [4, 4, 4, 4, 4]  avg=4.0
+   💾 checkpoint saved (34/39 articles)
+
+[ 35/39] ID=35  "Kann sich an Wahlurne auswirken Einkommensungleichheit in Deutschland …"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=4, conf=85, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=4, conf=85, backend=ollama
+   Run 5: score=None, conf=None, backend=ollama
+   → scores: [None, 4, 4, 4, None]  avg=4.0
+   💾 checkpoint saved (35/39 articles)
+
+[ 36/39] ID=36  "Einkommensverteilung Deutschland ist so ungleich wie vor 100 Jahren De…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=4, conf=90, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=4, conf=85, backend=ollama
+   → scores: [None, 4, None, None, 4]  avg=4.0
+   💾 checkpoint saved (36/39 articles)
+
+[ 37/39] ID=37  "ericht zu sozialer Ungleichheit Mehr Vermögen für alle und besonders f…"
+   Run 1: score=4, conf=90, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=4, conf=85, backend=ollama
+   Run 4: score=None, conf=None, backend=ollama
+   Run 5: score=3, conf=85, backend=ollama
+   → scores: [4, None, 4, None, 3]  avg=3.7
+   💾 checkpoint saved (37/39 articles)
+
+[ 38/39] ID=38  "Die soziale Ungleichheit nimmt ab Die Kluft zwischen Arm und Reich wir…"
+   Run 1: score=5, conf=85, backend=ollama
+   Run 2: score=None, conf=None, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=6, conf=90, backend=ollama
+   Run 5: score=5, conf=85, backend=ollama
+   → scores: [5, None, None, 6, 5]  avg=5.3
+   💾 checkpoint saved (38/39 articles)
+
+[ 39/39] ID=39  "Warum Arm und Reich wieder gleicher werden Von Jan Grossarth Es ist ei…"
+   Run 1: score=None, conf=None, backend=ollama
+   Run 2: score=5, conf=85, backend=ollama
+   Run 3: score=None, conf=None, backend=ollama
+   Run 4: score=5, conf=70, backend=ollama
+   Run 5: score=6, conf=80, backend=ollama
+   → scores: [None, 5, None, 5, 6]  avg=5.3
+   💾 checkpoint saved (39/39 articles)
+
+
+✅  Summary saved  → Results_gpt-oss:120b.csv
+✅  Details saved  → Results_gpt-oss:120b_details.csv
+🗑️   Checkpoint removed → Results_gpt-oss:120b_checkpoint.csv

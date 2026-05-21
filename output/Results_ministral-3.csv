@@ -1,0 +1,322 @@
+============================================================
+  CLS Classifier — Qwen3 Edition
+  Articles : 39
+  Runs     : 5
+  Primary  : Ollama Cloud (ministral-3:8b-cloud)
+  Fallback : OpenRouter (qwen/qwen3.5-9b)
+============================================================
+
+[  1/39] ID=1  "Wir müssen Superreiche endlich stärker besteuern  Das reichste Prozent…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[  2/39] ID=2  "Politologin über soziale Ungleichheit „Ich habe die Extreme kennengele…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[  3/39] ID=3  "Soziales Leben Hohe Mieten treiben Menschen in die Armut Eine Podiumsd…"
+   Run 1: score=6, conf=90, backend=ollama
+   Run 2: score=4, conf=90, backend=ollama
+   Run 3: score=4, conf=90, backend=ollama
+   Run 4: score=4, conf=90, backend=ollama
+   Run 5: score=4, conf=90, backend=ollama
+   → scores: [6, 4, 4, 4, 4]  avg=4.4
+
+[  4/39] ID=4  "     Es war die größte Gräueltat, die die Taliban seit ihrer Gründung …"
+   Run 1: score=5, conf=30, backend=ollama
+   Run 2: score=5, conf=30, backend=ollama
+   Run 3: score=5, conf=30, backend=ollama
+   Run 4: score=5, conf=30, backend=ollama
+   Run 5: score=5, conf=70, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[  5/39] ID=5  "Marktwirtschaft: Effizient, aber nicht gerecht  Die Marktwirtschaft er…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[  6/39] ID=6  "Fairer Kapitalismus Gerechtigkeit ist machbar Der Kapitalismus ist ein…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[  7/39] ID=7  "Reformen Die Bundesregierung steckt in einem Steuerdilemma Finanzminis…"
+   Run 1: score=5, conf=95, backend=ollama
+   Run 2: score=5, conf=90, backend=ollama
+   Run 3: score=5, conf=90, backend=ollama
+   Run 4: score=5, conf=95, backend=ollama
+   Run 5: score=5, conf=90, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[  8/39] ID=8  "     Als Christian Salle den Drogeriemarkt in der Hamburger Innenstadt…"
+   Run 1: score=7, conf=90, backend=ollama
+   Run 2: score=7, conf=95, backend=ollama
+   Run 3: score=7, conf=90, backend=ollama
+   Run 4: score=7, conf=90, backend=ollama
+   Run 5: score=7, conf=90, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[  9/39] ID=9  "MEINUNG Das wahre Problem des deutschen Sozialstaats Deutschland kassi…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 10/39] ID=10  "Wie man ein reiches Land arm regiert Deutschland hat sich in teuren Tr…"
+   Run 1: score=7, conf=95, backend=ollama
+   Run 2: score=7, conf=95, backend=ollama
+   Run 3: score=7, conf=95, backend=ollama
+   Run 4: score=7, conf=95, backend=ollama
+   Run 5: score=7, conf=95, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[ 11/39] ID=11  "Diese Reform des Sozialstaats wäre ein Gewinn für alle Eine Kommission…"
+   Run 1: score=5, conf=90, backend=ollama
+   Run 2: score=5, conf=90, backend=ollama
+   Run 3: score=5, conf=90, backend=ollama
+   Run 4: score=5, conf=90, backend=ollama
+   Run 5: score=5, conf=90, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[ 12/39] ID=12  "ZUKUNFT DES SOZIALSTAATS : Faulheit, Bullshit, Klugscheißerei Welcher …"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[ 13/39] ID=13  "Der Sozialstaat braucht mehr als ein Facelifting Gesetzliche Ansprüche…"
+   Run 1: score=7, conf=95, backend=ollama
+   Run 2: score=7, conf=95, backend=ollama
+   Run 3: score=7, conf=95, backend=ollama
+   Run 4: score=7, conf=95, backend=ollama
+   Run 5: score=7, conf=95, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[ 14/39] ID=14  "Tax the rich? Steuergerechtigkeit ist mehr als eine Neiddebatte Von Ma…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[ 15/39] ID=15  "Wie man den Kapitalismus zum Stillstand bringt Die Ideen der "Vulkangr…"
+   Run 1: score=1, conf=95, backend=ollama
+   Run 2: score=1, conf=95, backend=ollama
+   Run 3: score=1, conf=95, backend=ollama
+   Run 4: score=1, conf=95, backend=ollama
+   Run 5: score=1, conf=95, backend=ollama
+   → scores: [1, 1, 1, 1, 1]  avg=1.0
+
+[ 16/39] ID=16  "Die Erbschaftsteuer ist eine scharfe Waffe im Dienst der Umverteilung …"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 17/39] ID=17  "Bessere Firmen dank Erbschaftsteuer Bisher bleiben Unternehmen oft in …"
+   Run 1: score=5, conf=95, backend=ollama
+   Run 2: score=5, conf=95, backend=ollama
+   Run 3: score=5, conf=95, backend=ollama
+   Run 4: score=5, conf=95, backend=ollama
+   Run 5: score=5, conf=95, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[ 18/39] ID=18  "Die Freiheit, nicht das Gleiche zu wollen Eine neue Untersuchung zum "…"
+   Run 1: score=5, conf=75, backend=ollama
+   Run 2: score=5, conf=70, backend=ollama
+   Run 3: score=5, conf=70, backend=ollama
+   Run 4: score=5, conf=70, backend=ollama
+   Run 5: score=5, conf=75, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[ 19/39] ID=19  "Erbschaftsteuer muss Ländersache sein Deutschland steht an einem Wende…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[ 20/39] ID=20  "Der Sozialstaat in der Bewährung Weiches Staatsstrukturprinzip oder ro…"
+   Run 1: score=4, conf=95, backend=ollama
+   Run 2: score=4, conf=95, backend=ollama
+   Run 3: score=4, conf=95, backend=ollama
+   Run 4: score=4, conf=95, backend=ollama
+   Run 5: score=4, conf=95, backend=ollama
+   → scores: [4, 4, 4, 4, 4]  avg=4.0
+
+[ 21/39] ID=21  "Große Worte, kleine Listen  Mit kleinteiligen To-do-Listen wird die EU…"
+   Run 1: score=6, conf=90, backend=ollama
+   Run 2: score=6, conf=85, backend=ollama
+   Run 3: score=6, conf=90, backend=ollama
+   Run 4: score=6, conf=85, backend=ollama
+   Run 5: score=6, conf=90, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[ 22/39] ID=22  "Schulden sind kein Zauberstab  Von Patrick Welter  Vor einem Jahr bega…"
+   Run 1: score=7, conf=90, backend=ollama
+   Run 2: score=7, conf=90, backend=ollama
+   Run 3: score=7, conf=90, backend=ollama
+   Run 4: score=7, conf=90, backend=ollama
+   Run 5: score=7, conf=90, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[ 23/39] ID=23  "Mehr Freiraum für Marktprozesse  Für Eingriffe aller Art gilt: Die Sum…"
+   Run 1: score=7, conf=95, backend=ollama
+   Run 2: score=7, conf=95, backend=ollama
+   Run 3: score=7, conf=95, backend=ollama
+   Run 4: score=7, conf=95, backend=ollama
+   Run 5: score=7, conf=95, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[ 24/39] ID=24  "Aktienrente jetzt!  Die Ampel-Koalition verschleppt die Aktienrente. F…"
+   Run 1: score=5, conf=90, backend=ollama
+   Run 2: score=6, conf=90, backend=ollama
+   Run 3: score=5, conf=90, backend=ollama
+   Run 4: score=6, conf=90, backend=ollama
+   Run 5: score=5, conf=90, backend=ollama
+   → scores: [5, 6, 5, 6, 5]  avg=5.4
+
+[ 25/39] ID=25  "Schuldenbremse einfach nur einhalten  Die Schuldenbremse des Grundgese…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+[ 26/39] ID=26  "Renten-Papst warnt vor Kosten-Explosion: Sozial-Beiträge könnten auf 5…"
+   Run 1: score=3, conf=90, backend=ollama
+   Run 2: score=3, conf=90, backend=ollama
+   Run 3: score=3, conf=90, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=90, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 27/39] ID=27  "Gunnar Schupelius – Mein Ärger: Regierung kann den Benzinpreis sofort …"
+   Run 1: score=4, conf=95, backend=ollama
+   Run 2: score=4, conf=95, backend=ollama
+   Run 3: score=4, conf=95, backend=ollama
+   Run 4: score=4, conf=95, backend=ollama
+   Run 5: score=4, conf=95, backend=ollama
+   → scores: [4, 4, 4, 4, 4]  avg=4.0
+
+[ 28/39] ID=28  "Wirtschaft fordert XL-Reformpaket: Merz soll es endlich so machen wie …"
+   Run 1: score=7, conf=95, backend=ollama
+   Run 2: score=7, conf=95, backend=ollama
+   Run 3: score=7, conf=95, backend=ollama
+   Run 4: score=7, conf=95, backend=ollama
+   Run 5: score=7, conf=95, backend=ollama
+   → scores: [7, 7, 7, 7, 7]  avg=7.0
+
+[ 29/39] ID=29  "Gleichheit macht glücklich  ÖKONOMIE Egalitäre Gesellschaften sind nic…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 30/39] ID=30  "Wer viel Geld verdient, hat in der Regel einen hohen sozialen Status. …"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 31/39] ID=31  "GesellschaftUngleichheit muss nicht gleichbedeutend mit Ungerechtigkei…"
+   Run 1: score=5, conf=90, backend=ollama
+   Run 2: score=6, conf=90, backend=ollama
+   Run 3: score=6, conf=90, backend=ollama
+   Run 4: score=5, conf=90, backend=ollama
+   Run 5: score=5, conf=90, backend=ollama
+   → scores: [5, 6, 6, 5, 5]  avg=5.4
+
+[ 32/39] ID=32  "Im Vergleich zu anderen Industrienationen fällt die Ungleichheit der N…"
+   Run 1: score=5, conf=95, backend=ollama
+   Run 2: score=5, conf=95, backend=ollama
+   Run 3: score=4, conf=95, backend=ollama
+   Run 4: score=5, conf=95, backend=ollama
+   Run 5: score=4, conf=95, backend=ollama
+   → scores: [5, 5, 4, 5, 4]  avg=4.6
+
+[ 33/39] ID=33  "Einkommen in Deutschland sind so ungleich verteilt wie noch nie  Der A…"
+   Run 1: score=4, conf=95, backend=ollama
+   Run 2: score=4, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=4, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [4, 4, 3, 4, 3]  avg=3.6
+
+[ 34/39] ID=34  "Lohnungleichheit steigt auf Rekordniveau Laut einer Studie der Hans-Bö…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 35/39] ID=35  "Kann sich an Wahlurne auswirken Einkommensungleichheit in Deutschland …"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 36/39] ID=36  "Einkommensverteilung Deutschland ist so ungleich wie vor 100 Jahren De…"
+   Run 1: score=3, conf=95, backend=ollama
+   Run 2: score=3, conf=95, backend=ollama
+   Run 3: score=3, conf=95, backend=ollama
+   Run 4: score=3, conf=95, backend=ollama
+   Run 5: score=3, conf=95, backend=ollama
+   → scores: [3, 3, 3, 3, 3]  avg=3.0
+
+[ 37/39] ID=37  "ericht zu sozialer Ungleichheit Mehr Vermögen für alle und besonders f…"
+   Run 1: score=2, conf=95, backend=ollama
+   Run 2: score=2, conf=95, backend=ollama
+   Run 3: score=2, conf=95, backend=ollama
+   Run 4: score=2, conf=95, backend=ollama
+   Run 5: score=2, conf=95, backend=ollama
+   → scores: [2, 2, 2, 2, 2]  avg=2.0
+
+[ 38/39] ID=38  "Die soziale Ungleichheit nimmt ab Die Kluft zwischen Arm und Reich wir…"
+   Run 1: score=5, conf=95, backend=ollama
+   Run 2: score=5, conf=95, backend=ollama
+   Run 3: score=5, conf=95, backend=ollama
+   Run 4: score=5, conf=95, backend=ollama
+   Run 5: score=5, conf=95, backend=ollama
+   → scores: [5, 5, 5, 5, 5]  avg=5.0
+
+[ 39/39] ID=39  "Warum Arm und Reich wieder gleicher werden Von Jan Grossarth Es ist ei…"
+   Run 1: score=6, conf=95, backend=ollama
+   Run 2: score=6, conf=95, backend=ollama
+   Run 3: score=6, conf=95, backend=ollama
+   Run 4: score=6, conf=95, backend=ollama
+   Run 5: score=6, conf=95, backend=ollama
+   → scores: [6, 6, 6, 6, 6]  avg=6.0
+
+✅  Summary saved → Results_ministral-3:8b-cloud.csv
+✅  Details saved → Results_ministral-3:8b-cloud_details.csv
